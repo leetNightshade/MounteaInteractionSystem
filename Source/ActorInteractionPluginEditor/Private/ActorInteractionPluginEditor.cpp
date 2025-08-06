@@ -497,14 +497,13 @@ void FActorInteractionPluginEditor::RegisterMenus()
 					"MounteaMenu",
 					FUIAction(),
 					FOnGetContent::CreateRaw(this, &FActorInteractionPluginEditor::MakeMounteaMenuWidget),
-					LOCTEXT("MounteaMainMenu_Label", "Mountea Interaction Menu"),
+					FText(),
 					LOCTEXT("MounteaMainMenu_Tooltip", "📂 Open Mountea Interaction Menu.\n\n❔ Provides link to Documentation, Support Discord and other Mountea Tools."),
 					FSlateIcon(FAIntPHelpStyle::Get().GetStyleSetName(), "AIntPStyleSet.Interaction"),
 					false,
 					"MounteaMenu"
 				));
 			
-			Entry.Label = LOCTEXT("MounteaMainMenu_Label", "Mountea Interaction Menu");
 			Entry.Name = TEXT("MounteaMenu");
 			Entry.StyleNameOverride = "CalloutToolbar";
 			Entry.SetCommandList(PluginCommands);
